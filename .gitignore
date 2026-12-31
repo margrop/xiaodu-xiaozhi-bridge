@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Runtime artifacts
+captures/
+certs/*.pem
+certs/*.key
